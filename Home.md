@@ -11,9 +11,13 @@ Il progetto separa regole di gioco, servizi applicativi, controller, interfaccia
 ## Indice della wiki
 
 🎮 [Funzionalità](Funzionalita)
+
 🏗️[Architettura](Architettura)
+
 🧠[Responsabilità delle Classi](Responsabilita-delle-Classi)
+
 🔌[Interfacce e Astrazioni](Interfacce-e-Astrazioni)
+
 🧩[Principi SOLID](Principi-SOLID)
 💾[Persistenza dei Dati](Persistenza-dei-Dati)
 🖥️ [Interfaccia Grafica](Interfaccia-Grafica)
