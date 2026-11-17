@@ -50,8 +50,4 @@ Le risorse grafiche sono in `src/main/resources`; i test sono in `src/test/java`
 
 La campagna prevede creazione dell'eroe, selezione dei bersagli, attacco base, abilità di classe, cure limitate, risposta nemica, vittoria, sconfitta, avanzamento e ripresa dal checkpoint. Il perimetro dettagliato è in [Funzionalità](Funzionalita).
 
-## Consegna
 
-La consegna comprende un repository pubblico, sorgenti compilabili ed eseguibili, README e wiki. Il repository del progetto contiene codice, wrapper, configurazione della build e test. Il README spiega l'avvio; questa wiki approfondisce il progetto.
-
-Le istruzioni del docente restano il riferimento per la valutazione e per eventuali aggiornamenti dei requisiti.
