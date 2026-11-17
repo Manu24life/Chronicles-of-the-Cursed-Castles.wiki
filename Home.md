@@ -19,12 +19,19 @@ Il progetto separa regole di gioco, servizi applicativi, controller, interfaccia
 🔌[Interfacce e Astrazioni](Interfacce-e-Astrazioni)
 
 🧩[Principi SOLID](Principi-SOLID)
+
 💾[Persistenza dei Dati](Persistenza-dei-Dati)
+
 🖥️ [Interfaccia Grafica](Interfaccia-Grafica)
+
 🔄[Estendibilità](Estendibilita)
+
 ⚠️ [Problemi e Soluzioni](Problemi-e-Soluzioni)
+
 🤖 [Uso dell'IA](Uso-dell-AI)
+
 📈 [Miglioramenti Futuri](Miglioramenti-Futuri)
+
 📚  [Strumenti e Metodologie](Strumenti-e-Metodologie)
 
 ## Avvio rapido
