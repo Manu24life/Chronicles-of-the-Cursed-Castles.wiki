@@ -46,7 +46,7 @@ classDiagram
 
 Il diagramma riassume le relazioni principali; non elenca tutti i metodi e i record del modello.
 
-## Fabbriche
+## Fabbriche (Factory Method pattern)
 
 | Contratto | Scopo |
 | --- | --- |
