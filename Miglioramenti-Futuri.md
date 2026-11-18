@@ -24,12 +24,6 @@ Ogni tipo di nemico potrebbe scegliere come agire in base allo stato dello scont
 | **Vampiro** | Quando ha poca vita, può recuperare una parte del danno inflitto. Un numero limitato di utilizzi evita che lo scontro si prolunghi eccessivamente. |
 | **Drago** | Sotto una soglia di vita passa a una seconda fase, alternando gli attacchi normali a un soffio annunciato in anticipo. |
 
-### Bilanciamento
-
-Il bilanciamento potrebbe partire da **scontri riproducibili con Mago e Cavaliere in ciascun castello**. Per ogni prova si registrerebbero turni impiegati, vita residua, cure consumate e utilizzi delle abilità. Nella Fortezza di Ferro sarebbe utile confrontare anche ordini diversi di eliminazione dei nemici, per verificare quanto la scelta del bersaglio incida sul risultato.
-
-Le prove partirebbero dalle regole attuali. Dopo aver introdotto un comportamento speciale, si ripeterebbero gli stessi scontri modificando **un parametro alla volta**, per esempio il danno del colpo caricato o la frequenza della cura del vampiro. L’obiettivo è lasciare a entrambe le classi più di una scelta praticabile e fare in modo che il giocatore possa reagire alle minacce annunciate.
-
 ## Salvataggi
 
 Un'evoluzione potrebbe introdurre più slot e un formato versionato del checkpoint, con migrazioni per i cambiamenti dei cataloghi.
