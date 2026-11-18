@@ -31,7 +31,7 @@ Entrambe le abilità iniziano disponibili. Dopo l'uso la ricarica è impostata a
 | --- | ---: | ---: | ---: |
 | Scheletro | 35 | 14 | 2 |
 | Orco | 65 | 20 | 5 |
-| Vampiro | 80 | 26 | 7 |
+| Vampiro | 70 | 26 | 7 |
 | Drago | 320 | 30 | 12 |
 
 Ogni ingresso in un castello crea nuove istanze degli avversari. I tipi di mostro definiscono statistiche e identità; i nemici usano l'attacco configurato per la battaglia.
@@ -67,7 +67,7 @@ stateDiagram-v2
 
 ## Cure e passaggio tra castelli
 
-La cura standard è utilizzabile **due volte per castello** e recupera il **5% della vita massima**, senza superarla: fino a 4 punti per il Mago o 6 per il Cavaliere. Il consumo avviene solo se la cura riesce.
+La cura standard è utilizzabile **due volte per castello** e recupera il **25% della vita massima**, fino al limite dei punti vita mancanti. Il Mago può recuperare fino a 20 punti vita e il Cavaliere fino a 30. Il consumo avviene solo se la cura riesce.
 
 All'ingresso in un nuovo castello vengono ripristinati la vita massima, le due cure e la disponibilità iniziale dell'abilità. I bonus accumulati vengono azzerati.
 
@@ -79,4 +79,4 @@ Il checkpoint conserva nome, codice della classe e codici dei castelli completat
 
 Inventario, equipaggiamento, esplorazione libera, dialoghi narrativi, audio e impostazioni persistenti non sono implementati. Le proposte relative a queste funzionalità sono in [Miglioramenti Futuri](Miglioramenti-Futuri).
 
-Fonti nel codice: [catalogo eroi](https://github.com/Manu24life/Chronicles-of-the-Cursed-Castles/blob/main/src/main/java/it/unicam/cs/mpgc/rpg125657/cursedcastles/model/eroe/ClassiEroe.java), [castelli](https://github.com/Manu24life/Chronicles-of-the-Cursed-Castles/blob/main/src/main/java/it/unicam/cs/mpgc/rpg125657/cursedcastles/model/castello/Castelli.java), [mostri](https://github.com/Manu24life/Chronicles-of-the-Cursed-Castles/blob/main/src/main/java/it/unicam/cs/mpgc/rpg125657/cursedcastles/model/mostro/TipiMostro.java) e [regole della battaglia](https://github.com/Manu24life/Chronicles-of-the-Cursed-Castles/blob/main/src/main/java/it/unicam/cs/mpgc/rpg125657/cursedcastles/model/combattimento/Battaglia.java).
+I dati e le regole sono definiti in [ConfigurazioneEroe](https://github.com/Manu24life/Chronicles-of-the-Cursed-Castles/blob/main/src/main/java/it/unicam/cs/mpgc/rpg125657/cursedcastles/model/eroe/ConfigurazioneEroe.java), [ConfigurazioneMostro](https://github.com/Manu24life/Chronicles-of-the-Cursed-Castles/blob/main/src/main/java/it/unicam/cs/mpgc/rpg125657/cursedcastles/model/mostro/ConfigurazioneMostro.java), [Castelli](https://github.com/Manu24life/Chronicles-of-the-Cursed-Castles/blob/main/src/main/java/it/unicam/cs/mpgc/rpg125657/cursedcastles/model/castello/Castelli.java) e [Battaglia](https://github.com/Manu24life/Chronicles-of-the-Cursed-Castles/blob/main/src/main/java/it/unicam/cs/mpgc/rpg125657/cursedcastles/model/combattimento/Battaglia.java).
