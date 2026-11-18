@@ -58,6 +58,14 @@ Questa pagina raccoglie problemi affrontati dal codice e le soluzioni presenti n
 
 **Verifica nel codice:** `HibernateProgressiRepositoryTest` e `HibernateTransazioneTest`.
 
+## Distribuire Hibernate in un runtime modulare
+
+**Problema:** Hibernate usa riflessione e servizi caricati dinamicamente; il solo rilevamento automatico delle dipendenze può non includere tutti gli SPI nell'immagine `jlink`.
+
+**Soluzione:** la build dichiara gli SPI nel modulo unificato e configura le aperture e le letture modulari richieste dal launcher. L'esecutore converte anche errori di collegamento o di configurazione dei servizi in errori presentabili dalla vista.
+
+**Riferimenti:** [configurazione della build](https://github.com/Manu24life/Chronicles-of-the-Cursed-Castles/blob/main/build.gradle.kts) e `EsecutoreComandiTest.segnalaAncheGliErroriDiConfigurazioneDeiServiziModulari`.
+
 ## Condividere le immagini senza condividere i nodi JavaFX
 
 **Problema:** un nodo grafico non può appartenere contemporaneamente a più contenitori, mentre ricaricare le stesse immagini spreca risorse.
