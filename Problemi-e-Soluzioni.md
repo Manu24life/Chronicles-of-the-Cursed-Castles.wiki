@@ -1,6 +1,6 @@
 # Problemi e Soluzioni
 
-Questa pagina raccoglie problemi affrontati dal codice e le soluzioni presenti nell'implementazione.
+Questa pagina raccoglie le scelte tecniche inerenti ai problemi affrontati dal codice e le soluzioni presenti nell'implementazione.
 
 ## Separare checkpoint e battaglia in memoria
 
