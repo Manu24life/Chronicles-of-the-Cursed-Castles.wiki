@@ -4,12 +4,12 @@
 
 Le responsabilità sono distribuite in base al tipo di cambiamento:
 
-- `AttaccoBase` cambia quando cambia la formula del danno.
-- `RicaricaATurni` cambia quando cambia la politica di disponibilità.
-- `Battaglia` cambia quando cambia l'ordine delle azioni o la determinazione dell'esito.
-- `Partita` cambia quando cambia il ciclo della campagna.
-- `HibernateProgressiRepository` cambia quando cambia l'accesso ai dati.
-- Le schermate cambiano quando cambia la presentazione.
+- `AttaccoBase` ha la responsabilità della formula del danno.
+- `RicaricaATurni` ha la responsabilità della politica di disponibilità.
+- `Battaglia` ha la responsabilità della l'ordine delle azioni che compongono una battaglia .
+- `Partita` si occupa del ciclo della campagna.
+- `HibernateProgressiRepository` ha come unico motivo per cambiare l'accesso ai dati.
+- Le schermate si occupano della presentazione all'utente.
 
 Per esempio, modificare i colori dei pulsanti richiede un intervento nella vista; modificare la percentuale di cura riguarda la regola del dominio. `ServizioGioco` coordina i casi d'uso senza duplicare la formula dell'attacco.
 
